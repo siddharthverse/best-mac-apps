@@ -22,6 +22,7 @@ A curated list of the best macOS apps for productivity, development, design, and
 - [Bear](https://bear.app) - Beautiful Markdown note-taking app for Apple devices.
 - [Notion](https://www.notion.com) - All-in-one workspace for notes, docs, and databases.
 - [Craft](https://www.craft.do) - Native document editor for structured notes and sharing.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Developer Tools
 
